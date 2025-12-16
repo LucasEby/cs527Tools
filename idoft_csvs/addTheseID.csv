@@ -1,0 +1,4 @@
+Module Path,Fully-Qualified Test Name (packageName.ClassName.methodName),Category,Status,PR Link,Notes
+pulsar-client,org.apache.pulsar.client.impl.schema.SchemaInfoTest$SchemaInfoBuilderTest.testNullPropertyValue,ID,Accepted,https://github.com/apache/pulsar/pull/24969,
+pulsar-client,org.apache.pulsar.client.impl.schema.SchemaInfoTest.testSchemaInfoToString,ID,Accepted,https://github.com/apache/pulsar/pull/24969,
+pulsar-docs-tools,org.apache.pulsar.docs.tools.CmdGenerateDocsTest.testGenerateDocs,ID,Accepted,https://github.com/apache/pulsar/pull/24973,
